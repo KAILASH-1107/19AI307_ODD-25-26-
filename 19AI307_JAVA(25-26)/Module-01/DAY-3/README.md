@@ -20,13 +20,14 @@ To write a Java program using looping statements to print a right-angled triangl
 
 
 ## PROGRAM:
- ```
+  ```
 /*
-Program to implement a Looping Statement using Java
-Developed by: Praveen Raj G
-RegisterNumber: 212224040245
+Program to implement variables and Operators using Java
+Developed by: Kailash V
+RegisterNumber:  212224240067
 */
 ```
+
 
 ## SOURCE CODE:
 ```
