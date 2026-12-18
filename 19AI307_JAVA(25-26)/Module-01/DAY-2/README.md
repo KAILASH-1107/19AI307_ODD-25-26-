@@ -36,9 +36,9 @@ To write a Java program that uses conditional statements to determine the state 
 ## PROGRAM:
  ```
 /*
-Program to implement a conditional statement using Java
-Developed by: 212224040245
-RegisterNumber: Praveen Raj G
+Program to implement variables and Operators using Java
+Developed by: Kailash V
+RegisterNumber:  212224240067
 */
 ```
 
